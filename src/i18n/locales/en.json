@@ -1,0 +1,12 @@
+{
+  "common": {
+    "app_name": "GymAi",
+    "welcome": "welcome",
+    "save": "save",
+    "cancel": "cancel"
+  },
+  "ejercicios": {
+    "bench_press": "Press de Banca",
+    "squad": "Sentadilla Libre"
+  }
+}
